@@ -1,8 +1,10 @@
 export const timelineData = [
+    // Public @SwordxStaff X listing mirrored at https://instalker.org/SwordxStaff; tracker record: https://gachafeed.moe/swordstaff/codes/ (Dec. 1, 2026).
+    ['2026-12-01',140,'Event','SXSTENSURA','No expiry; CG unknown.','event',null,'unconfirmed'],
     // Community code trackers: https://waifutiers.com/sword-x-staff/codes/ (seen working Nov. 25, 2026) and https://www.pocketgamer.com/sword-x-staff/codes/ (updated Nov. 22).
-    ['2026-11-25',134,'Event','Gift code · ADOR','Community-tracker sighting Nov. 25; release, expiry, and CG redemption unverified.','event',null,'unconfirmed'],
+    ['2026-11-25',134,'Event','Gift code · ADOR','Community report Nov. 25; CG use unknown.','event',null,'unconfirmed'],
     // Community report: https://www.mrguider.org/codes/sword-x-staff-codes/ (checked Nov. 24, 2026)
-    ['2026-11-24',133,'Event','Gift code · ASTRID (community)','MrGuider: Nov24; expires Dec1 00:00 UTC-5 (05:00Z). Rewards, official status, CG redemption unverified.','event','2026-12-01','unconfirmed','2026-12-01T05:00:00Z'],
+    ['2026-11-24',133,'Event','ASTRID (community)','MrGuider expiry Dec. 1 00:00 UTC-5 (05:00Z); CG use unknown.','event','2026-12-01','unconfirmed','2026-12-01T05:00:00Z'],
 
     // Community reports: https://www.gamesradar.com/games/rpg/sword-x-staff-codes/ https://gachafeed.moe/swordstaff/codes/ and https://www.memuplay.com/blog/sword-x-staff-codes.html (checked Nov. 17, 2026)
     ['2026-11-17',126,'Event','SUNSPIRE · community','300 Raw Ore + 1 Stellatie; expires Nov. 24, 00:00 UTC-5. CG redemption unverified.','event','2026-11-24','unconfirmed','2026-11-24T05:00:00Z'],
