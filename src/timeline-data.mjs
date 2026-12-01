@@ -2,7 +2,10 @@ export const timelineData = [
     // Community code trackers: https://waifutiers.com/sword-x-staff/codes/ (seen working Nov. 25, 2026) and https://www.pocketgamer.com/sword-x-staff/codes/ (updated Nov. 22).
     ['2026-11-25',134,'Event','Gift code · ADOR','Community-tracker sighting Nov. 25; release, expiry, and CG redemption unverified.','event',null,'unconfirmed'],
     // Community report: https://www.mrguider.org/codes/sword-x-staff-codes/ (checked Nov. 24, 2026)
-    ['2026-11-24',133,'Event','Gift code · ASTRID (community)','MrGuider: Nov24; expires Dec1 00:00 UTC-5 (05:00Z). Rewards, official status, CG redemption unverified.','event','2026-12-01','unconfirmed','2026-12-01T05:00:00Z'],
+    ['2026-11-24',133,'Event','Gift code · ASTRID (community)','MrGuider: Nov24; reported expiry Dec1 00:00 UTC-5 (05:00Z), now passed. Rewards, official status, and CG redemption unverified.','event','2026-12-01','unconfirmed','2026-12-01T05:00:00Z'],
+
+    // Community-only reports: https://www.ldplayer.net/codes/sword-x-staff-redeem-codes.html https://ucngame.com/codes/sword-x-staff-codes/ (checked Dec. 1, 2026). Other regional sources explicitly tag this code for Korea/Vietnam; CG eligibility is unknown.
+    ['2026-12-01',140,'Event','Gift code · WELCOME04 (region unconfirmed)','LDPlayer and UCN list WELCOME04, valid through Dec. 7 (exact expiry time/timezone unspecified). Korean/Vietnamese code lists also report it; Charming Glance eligibility and redemption unverified.','event','2026-12-07','unconfirmed'],
 
     // Community reports: https://www.gamesradar.com/games/rpg/sword-x-staff-codes/ https://gachafeed.moe/swordstaff/codes/ and https://www.memuplay.com/blog/sword-x-staff-codes.html (checked Nov. 17, 2026)
     ['2026-11-17',126,'Event','SUNSPIRE · community','300 Raw Ore + 1 Stellatie; expires Nov. 24, 00:00 UTC-5. CG redemption unverified.','event','2026-11-24','unconfirmed','2026-11-24T05:00:00Z'],
