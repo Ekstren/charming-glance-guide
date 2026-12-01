@@ -1,4 +1,4 @@
 {
-  "commit": "8a84b8b",
-  "description": "Reviewed the community-reported ADOR and ASTRID code entries and Tensura global event window in light and dark timeline layouts; unconfirmed labels render clearly with no layout or style changes."
+  "commit": "7e666129e71bf85539a164c719b6e6e626f4e09f",
+  "description": "Reviewed the SXSTENSURA community code entry and updated ADOR/ASTRID status copy; unconfirmed labels and Tensura timing remain clear in light and dark timeline layouts, with no layout or style changes."
 }
