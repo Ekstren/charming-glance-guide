@@ -48,19 +48,19 @@ export const timelineData = [
     ['2026-08-30',47,'Feature','Season 2 Day 1 checklist','<span class="launchChecklist"><span><b>1.</b><strong>Start with rollover rewards.</strong><em>Season 2 is live; collect the new-season rewards before spending progression resources.</em></span><span><b>2.</b><strong>Claim Astral / season rewards.</strong><em>Grab rollover, Astral Pact, and other immediately available season rewards.</em></span><span><b>3.</b><strong>Rank up as far as possible.</strong><em>Do this before spending Stamina or Material Realm resources so later rewards use your higher rank where applicable.</em></span><span><b>4.</b><strong>Claim your saved Bed EXP.</strong><em>Collect the banked 34 hours now. Current community testing says waiting for statues does not increase EXP already stored.</em></span><span><b>5.</b><strong>Push the new map and activate reachable statues.</strong><em>Explore as far as your level allows and activate every Goddess / Lost Goddess Statue you can reach.</em></span><span><b>6.</b><strong>Use Bed boosts after statue progress.</strong><em>Use the free 2-hour Bed boost and other Bed speed-ups after pushing statues so the new rate applies to the boosted time.</em></span><span><b>7.</b><strong>Spend Stamina and Material Realm resources.</strong><em>Once rank and early map progress are set, start using saved Realm tools, refreshes, and Stamina.</em></span><span><b>8.</b><strong>Finish progression cleanup.</strong><em>Do class advancement, relics, gear, Fantomons, and other upgrades as the new level gates open.</em></span></span>','feature'],
     // TOURNAMENT_TIMING_SEP9_V1: direct Charming Glance screenshots taken just after midnight Sep. 9 PDT.
     // Standard Tournament registration showed ~2d 5h remaining (Friday reset); Nexus itself showed ~3d 19h to start (Saturday evening).
-    ['2026-09-05',53,'Event','Server Tournament','Weekly server tournament: registration opens Friday, matches run Saturday, and top teams advance to Nexus.','event'],
-    ['2026-09-12',60,'Event','Server Tournament','Weekly server tournament: registration opens Friday, matches run Saturday, and top teams advance to Nexus.','event'],
+    ['2026-09-05',53,'Event','Server Tournament','Registration Fri; matches Sat; top teams advance to Nexus.','event'],
+    ['2026-09-12',60,'Event','Server Tournament','Registration Fri; matches Sat; top teams advance to Nexus.','event'],
     ['2026-09-12',60,'Event','Nexus Tournament · 4v4','A cross-server 4v4 tournament for teams that qualify through the weekly Server Tournament.','event'],
-    ['2026-09-19',67,'Event','Server Tournament','Weekly server tournament: registration opens Friday, matches run Saturday, and top teams advance to Nexus.','event'],
-    ['2026-09-26',74,'Event','Server Tournament','Weekly server tournament: registration opens Friday, matches run Saturday, and top teams advance to Nexus.','event'],
+    ['2026-09-19',67,'Event','Server Tournament','Registration Fri; matches Sat; top teams advance to Nexus.','event'],
+    ['2026-09-26',74,'Event','Server Tournament','Registration Fri; matches Sat; top teams advance to Nexus.','event'],
     ['2026-09-26',74,'Event','Nexus Tournament · 4v4','A cross-server 4v4 tournament for teams that qualify through the weekly Server Tournament.','event'],
-    ['2026-10-03',81,'Event','Server Tournament','Weekly server tournament: registration opens Friday, matches run Saturday, and top teams advance to Nexus.','event'],
-    ['2026-10-10',88,'Event','Server Tournament','Weekly server tournament: registration opens Friday, matches run Saturday, and top teams advance to Nexus.','event'],
+    ['2026-10-03',81,'Event','Server Tournament','Registration Fri; matches Sat; top teams advance to Nexus.','event'],
+    ['2026-10-10',88,'Event','Server Tournament','Registration Fri; matches Sat; top teams advance to Nexus.','event'],
     ['2026-10-10',88,'Event','Nexus Tournament · 4v4','A cross-server 4v4 tournament for teams that qualify through the weekly Server Tournament.','event'],
-    ['2026-10-17',95,'Event','Server Tournament','Weekly server tournament: registration opens Friday, matches run Saturday, and top teams advance to Nexus.','event'],
-    ['2026-10-24',102,'Event','Server Tournament','Weekly server tournament: registration opens Friday, matches run Saturday, and top teams advance to Nexus.','event'],
+    ['2026-10-17',95,'Event','Server Tournament','Registration Fri; matches Sat; top teams advance to Nexus.','event'],
+    ['2026-10-24',102,'Event','Server Tournament','Registration Fri; matches Sat; top teams advance to Nexus.','event'],
     ['2026-10-24',102,'Event','Nexus Tournament · 4v4','A cross-server 4v4 tournament for teams that qualify through the weekly Server Tournament.','event'],
-    ['2026-10-31',109,'Event','Server Tournament','Weekly server tournament: registration opens Friday, matches run Saturday, and top teams advance to Nexus.','event'],
+    ['2026-10-31',109,'Event','Server Tournament','Registration Fri; matches Sat; top teams advance to Nexus.','event'],
     ['2026-09-01',49,'Collab','Vegetables Fairy Pt. 2 · free emoticons','CONFIRMED by the official Sword x Staff Global announcements channel on Sep. 1: 8 limited-time collaboration Emoticons are free. The notice says 4 come from sign-in, 4 from Shop exchange, and the remaining 4 can be obtained from the prize wheel. This is a pre-launch/reward announcement only; it does not confirm the full Vegetables Fairy Part Two collab is live or provide an exact collab start/end date.','event'],
 
     ['2026-08-30',47,'Class Advancement','Tier 4 class advancement','Level-gated in Season 2: unlocks at Player Lv.106 · Class Lv.89 · Tier 3 class Lv.19 · Loong Haven Five. Date is shown at the S2 start only as a timeline reference; actual unlock happens when Lv.106 is reached.','class-advancement'],
@@ -113,6 +113,9 @@ export const timelineData = [
     ['2026-11-19',128,'Seasonal Map','Cosmic Voyage','Aethyris seasonal exploration map · date follows the maintained Day-128 projection','seasonal-map',null,'unconfirmed'],
     ['2026-12-02',141,'Dungeon','Abyssal Bastion','Normal 20M · Hard 26M · Nightmare 30M · Purgatory 46M · pre-release English/data name','dungeon'],
     ['2026-12-05',144,'Ancient Relic','Aethyris Relic II','Second Aethyris relic gacha · final Global banner title not yet verified','ancient-relic'],
+    // Community game-data schedule for global servers: https://www.purrwikimania.com/blog/update-150 (checked Dec. 3, 2026); CG availability is unconfirmed.
+    ['2026-12-14',153,'Event','PC client launch · community','Global: Dec. 14 15:00 UTC–Jan. 4, 2027 15:00 UTC; CG timing unconfirmed.','event',null,'unconfirmed'],
+    ['2026-12-18',157,'Event','Starfrost Fete · community','Global: Dec. 18 13:00 UTC–Jan. 8, 2027 12:00 UTC; CG timing unconfirmed.','event',null,'unconfirmed'],
     // Official dungeon preview: https://discord.com/channels/1410146553573802088/1427172679521407056/1560523971177218138
     ['2026-12-16',155,'Dungeon','Court of Purification','Soulbinder Set dungeon in Aethyris, guarded by the Lord of Decay and corrupted Aethyrine soldiers. Normal 32.5M · Hard 43M · Nightmare 50.5M · Purgatory 75M (community power estimates). Official Oct. 16 preview confirms the dungeon name and set; its launch notice applies to the earliest Aethyris servers. This Charming Glance date remains projected from Server Day 155.','dungeon'],
     ['2026-12-20',159,'Fantomon','Prismora','Aethyris Fantomon · S3 Day 46','fantomon',null,'unconfirmed'],
