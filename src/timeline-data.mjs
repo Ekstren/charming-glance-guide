@@ -114,14 +114,14 @@ export const timelineData = [
     ['2026-12-02',141,'Dungeon','Abyssal Bastion','Normal 20M · Hard 26M · Nightmare 30M · Purgatory 46M · pre-release English/data name','dungeon'],
     ['2026-12-05',144,'Ancient Relic','Aethyris Relic II','Second Aethyris relic gacha · final Global banner title not yet verified','ancient-relic'],
     // Community game-data schedule for global servers: https://www.purrwikimania.com/events (checked Dec. 4, 2026); CG availability is unconfirmed.
-    ['2026-12-07',146,'Event','Tensura side events · community','Global: Dec. 7, 13:00 UTC opens Great Slime Adventure, Monster Conquest, and The Oni Princess’s Tailor; these end with the collab Dec. 12, 12:00 UTC. CG timing unconfirmed.','event',null,'unconfirmed'],
-    ['2026-12-07',146,'Event','Chic Chores & Noble Ritual · community','Global schedule: Dec. 7, 13:00 UTC–Dec. 21, 12:00 UTC; CG timing unconfirmed.','event',null,'unconfirmed'],
-    ['2026-12-12',151,'Event','Academy Fantasia & Magic Stationery · community','Global schedule: Dec. 12, 13:00 UTC–Dec. 26, 12:00 UTC; CG timing unconfirmed.','event',null,'unconfirmed'],
+    ['2026-12-07',146,'Event','Tensura side events · community','Global: Dec. 7 13:00 UTC opens Great Slime Adventure, Monster Conquest & The Oni Princess’s Tailor; ends Dec. 12 12:00 UTC. CG timing unconfirmed.','event',null,'unconfirmed'],
+    ['2026-12-07',146,'Event','Chic Chores & Noble Ritual · community','Global: Dec. 7 13:00–Dec. 21 12:00 UTC; CG timing unconfirmed.','event',null,'unconfirmed'],
+    ['2026-12-12',151,'Event','Academy Fantasia & Magic Stationery · community','Global: Dec. 12 13:00–Dec. 26 12:00 UTC; CG timing unconfirmed.','event',null,'unconfirmed'],
     // Community game-data schedule for global servers: https://www.purrwikimania.com/blog/update-150 (checked Dec. 3, 2026); CG availability is unconfirmed.
     ['2026-12-14',153,'Event','PC client launch · community','Global: Dec. 14 15:00 UTC–Jan. 4, 2027 15:00 UTC; CG timing unconfirmed.','event',null,'unconfirmed'],
-    ['2026-12-18',157,'Event','Starfrost Fete · community','Global: Dec. 18 13:00 UTC–Jan. 8, 2027 12:00 UTC; CG timing unconfirmed.','event',null,'unconfirmed'],
-    ['2026-12-21',160,'Event','Asuran Wraith & Inari’s Dance · community','Global schedule: Dec. 21, 13:00 UTC–Jan. 4, 2027, 12:00 UTC; CG timing unconfirmed.','event',null,'unconfirmed'],
-    ['2026-12-25',164,'Event','Starfrost Fete additions · community','Global: Dec. 25, 13:00 UTC opens Wonder Boxes, Starfrost Haven, Snowfall Fireworks, Starfrost Bash, and Whimsical Mimic; Jan. 1, 2027, 13:00 UTC opens Starwish Bonds (ends Jan. 8, 12:00 UTC). CG timing unconfirmed.','event',null,'unconfirmed'],
+    ['2026-12-18',157,'Event','Starfrost Fete · community','Global: Dec. 18 13:00–Jan. 8 12:00 UTC; CG timing unconfirmed.','event',null,'unconfirmed'],
+    ['2026-12-21',160,'Event','Asuran Wraith & Inari’s Dance · community','Global: Dec. 21 13:00–Jan. 4 12:00 UTC; CG timing unconfirmed.','event',null,'unconfirmed'],
+    ['2026-12-25',164,'Event','Starfrost Fete additions · community','Global UTC: Dec. 25 13:00 opens Wonder Boxes, Starfrost Haven, Snowfall Fireworks, Starfrost Bash & Whimsical Mimic; Jan. 1 13:00 opens Starwish Bonds; ends Jan. 8 12:00. CG timing unconfirmed.','event',null,'unconfirmed'],
     // Official dungeon preview: https://discord.com/channels/1410146553573802088/1427172679521407056/1560523971177218138
     ['2026-12-16',155,'Dungeon','Court of Purification','Soulbinder Set dungeon in Aethyris, guarded by the Lord of Decay and corrupted Aethyrine soldiers. Normal 32.5M · Hard 43M · Nightmare 50.5M · Purgatory 75M (community power estimates). Official Oct. 16 preview confirms the dungeon name and set; its launch notice applies to the earliest Aethyris servers. This Charming Glance date remains projected from Server Day 155.','dungeon'],
     ['2026-12-20',159,'Fantomon','Prismora','Aethyris Fantomon · S3 Day 46','fantomon',null,'unconfirmed'],
@@ -139,7 +139,7 @@ export const timelineData = [
     ['2027-02-25',226,'Feature','Hapadi area-unlock stockpile','Gateway Key ×5 · Magic Drill ×2 · Water Mine ×2 · season item ×5 (QY calls it “lego”; final Global item name unverified)','feature'],
     ['2027-02-25',226,'Fantomon','Fantomon Resonance unlock','Level-gated at Player Lv.180 during Hapadi; Day 1 date is only the projected season reference.','fantomon'],
     // Community game-data schedule for Global servers: https://www.purrwikimania.com/blog/update-150 (checked Dec. 5, 2026); future date may move and CG availability is unconfirmed.
-    ['2027-03-01',230,'Event','Electromagnetic Cannon · community','Global schedule: Mar. 1, 13:00 UTC–Mar. 22, 12:00 UTC. Community source infers a Railgun collaboration from game data; event name and Charming Glance availability are unconfirmed.','event',null,'unconfirmed'],
+    ['2027-03-01',230,'Event','Electromagnetic Cannon · community','Railgun collab inferred from game data; Global schedule Mar. 1 13:00–Mar. 22 12:00 UTC; CG timing unconfirmed.','event',null,'unconfirmed'],
     ['2027-03-10',239,'Dungeon','Pirate Galleon','Hapadi Day 14 · Normal 35M + Player Lv.190 · Hard 48M · Nightmare 57M · Purgatory 84M · pre-release English/data name','dungeon'],
     ['2027-03-10',239,'Feature','Season Power unlock','Hapadi Day 14 · Player Lv.190','feature'],
     ['2027-03-11',240,'Seasonal Map','Grotesque Fairground','Hapadi Day 15 season map · pre-release English/data name','seasonal-map'],
