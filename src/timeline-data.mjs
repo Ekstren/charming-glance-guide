@@ -117,8 +117,8 @@ export const timelineData = [
     ['2026-12-07',146,'Event','Tensura side events · community','Global: Dec. 7 13:00 UTC opens Great Slime Adventure, Monster Conquest & The Oni Princess’s Tailor; ends Dec. 12 12:00 UTC. CG timing unconfirmed.','event',null,'unconfirmed'],
     ['2026-12-07',146,'Event','Chic Chores & Noble Ritual · community','Global: Dec. 7 13:00–Dec. 21 12:00 UTC; CG timing unconfirmed.','event',null,'unconfirmed'],
     ['2026-12-12',151,'Event','Academy Fantasia & Magic Stationery · community','Global: Dec. 12 13:00–Dec. 26 12:00 UTC; CG timing unconfirmed.','event',null,'unconfirmed'],
-    // Community game-data schedule for global servers: https://www.purrwikimania.com/blog/update-150 (checked Dec. 3, 2026); CG availability is unconfirmed.
-    ['2026-12-14',153,'Event','PC client launch · community','Global: Dec. 14 15:00 UTC–Jan. 4, 2027 15:00 UTC; CG timing unconfirmed.','event',null,'unconfirmed'],
+    // Community game-data schedule for global servers: https://www.purrwikimania.com/updates (Build 160, checked Dec. 7, 2026); CG availability is unconfirmed.
+    ['2026-12-23',162,'Event','PC client launch · community','Global: Dec. 23 15:00 UTC (was Dec. 14); notice through Jan. 12 at latest. CG timing unknown.','event',null,'unconfirmed'],
     ['2026-12-18',157,'Event','Starfrost Fete · community','Global: Dec. 18 13:00–Jan. 8 12:00 UTC; CG timing unconfirmed.','event',null,'unconfirmed'],
     ['2026-12-21',160,'Event','Asuran Wraith & Inari’s Dance · community','Global: Dec. 21 13:00–Jan. 4 12:00 UTC; CG timing unconfirmed.','event',null,'unconfirmed'],
     ['2026-12-25',164,'Event','Starfrost Fete additions · community','Global UTC: Dec. 25 13:00 opens Wonder Boxes, Starfrost Haven, Snowfall Fireworks, Starfrost Bash & Whimsical Mimic; Jan. 1 13:00 opens Starwish Bonds; ends Jan. 8 12:00. CG timing unconfirmed.','event',null,'unconfirmed'],
