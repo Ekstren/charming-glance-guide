@@ -1,4 +1,4 @@
 {
-  "commit": "fa23c5d",
-  "description": "Reviewed the Dec. 23, 2026 community Global PC client date correction; Charming Glance timing remains unconfirmed, with no layout or style changes."
+  "commit": "925191d",
+  "description": "Reviewed the Dec. 8 community FREYA code report; its Dec. 15 cutoff has no timezone, so Charming Glance redemption remains unverified."
 }
