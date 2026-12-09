@@ -1,6 +1,6 @@
 export const timelineData = [
-    // Community reports: https://www.gamesradar.com/games/rpg/sword-x-staff-codes/ and https://waifutiers.com/sword-x-staff/codes/; exact cutoff: https://www.mrguider.org/codes/sword-x-staff-codes/ (Dec. 8, 2026). CG redemption remains unverified.
-    ['2026-12-08',147,'Event','Gift code · FREYA · community','160 Dawnium; GamesRadar/Waifutiers report active Dec. 8. MrGuider cutoff Dec. 15, 00:00 UTC-5 (05:00Z). GachaFeed’s 14:41 UTC check predated the report. CG status unverified.','event','2026-12-15','unconfirmed','2026-12-15T05:00:00Z'],
+    // Community reports: https://www.gamesradar.com/games/rpg/sword-x-staff-codes/ and https://waifutiers.com/sword-x-staff/codes/; exact cutoff: https://www.mrguider.org/codes/sword-x-staff-codes/ (Dec. 8, 2026); https://gachafeed.moe/swordstaff/codes/ still omits FREYA.
+    ['2026-12-08',147,'Event','Gift code · FREYA · community','160 Dawnium; GamesRadar/Waifutiers report active Dec. 8. MrGuider cutoff Dec. 15, 00:00 UTC-5 (05:00Z). GachaFeed’s Dec. 9 list still omits FREYA. CG status unverified.','event','2026-12-15','unconfirmed','2026-12-15T05:00:00Z'],
     // Public @SwordxStaff X listing mirrored at https://instalker.org/SwordxStaff; tracker record: https://gachafeed.moe/swordstaff/codes/ (Dec. 1, 2026).
     ['2026-12-01',140,'Event','SXSTENSURA','No expiry; CG unknown.','event',null,'unconfirmed'],
     // Community code trackers: https://waifutiers.com/sword-x-staff/codes/ (seen working Nov. 25, 2026) and https://www.pocketgamer.com/sword-x-staff/codes/ (updated Nov. 22).
