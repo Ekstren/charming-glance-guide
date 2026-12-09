@@ -1,4 +1,4 @@
 {
-  "commit": "925191d",
-  "description": "Reviewed the Dec. 8 community FREYA code report; its Dec. 15 cutoff has no timezone, so Charming Glance redemption remains unverified."
+  "commit": "198e272",
+  "description": "Reviewed the Dec. 8 community FREYA code report and Dec. 15 00:00 UTC-5 cutoff; Charming Glance redemption remains unverified."
 }
