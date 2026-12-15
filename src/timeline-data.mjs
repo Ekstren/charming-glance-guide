@@ -1,4 +1,6 @@
 export const timelineData = [
+    // GamesRadar Dec. 15: https://www.gamesradar.com/games/rpg/sword-x-staff-codes/ ; expiry clock/timezone not specified.
+    ['2026-12-15',154,'Event','Gift code · GERALD · community','10 Rare Auroral Badges + 80 Dawnium. GamesRadar reports Dec. 22 expiry; time zone and CG redemption unverified.','event',null,'unconfirmed'],
     // Community reports: https://www.gamesradar.com/games/rpg/sword-x-staff-codes/ and https://waifutiers.com/sword-x-staff/codes/; exact cutoff: https://www.mrguider.org/codes/sword-x-staff-codes/ (Dec. 8, 2026); https://gachafeed.moe/swordstaff/codes/ checked Dec. 13 still omits FREYA.
     ['2026-12-08',147,'Event','Gift code · FREYA · community','160 Dawnium; GamesRadar/Waifutiers report active Dec. 8. MrGuider cutoff Dec. 15, 00:00 UTC-5 (05:00Z). GachaFeed’s Dec. 13 list still omits FREYA. CG status unverified.','event','2026-12-15','unconfirmed','2026-12-15T05:00:00Z'],
     // Public @SwordxStaff X listing mirrored at https://instalker.org/SwordxStaff; tracker record: https://gachafeed.moe/swordstaff/codes/ (Dec. 1, 2026).
@@ -137,7 +139,7 @@ export const timelineData = [
     // ---- Season 4 · Hapadi ----
     // QY currently lists S3 at ~112 days. With the projected Nov 5 Aethyris anchor, that places Hapadi on Feb 25 / Server Day 226.
     // These absolute dates remain merger-sensitive; the season-day offsets are the stronger reference.
-    ['2027-02-25',226,'Region','Hapadi opens','UNCONFIRMED Charming Glance Season 4 projection. Current QY scheduling uses an ~112-day S3 and places Hapadi at Server Day 226 / Feb. 25. A separate fixed older-server calendar points to a Tier 6 boundary at Server Day 215 / Feb. 14, so the exact rollover remains unresolved; Feb. 25 stays the lead projection until the Charming Glance telescope/countdown or official Global notice confirms it. “Hapadi” is already present in current Global relic data.','region',null,'unconfirmed'],
+    ['2027-02-25',226,'Region','Hapadi opens','UNCONFIRMED CG S4 projection. QY’s ~112-day S3 puts Hapadi at Day 226 / Feb. 25. An older-server calendar puts Tier 6 at Day 215 / Feb. 14. Feb. 25 leads pending CG telescope/countdown or official Global notice. Hapadi appears in Global relic data.','region',null,'unconfirmed'],
     ['2027-02-25',226,'Dungeon','Ingenious Clocktower','Hapadi Day 1 · Normal · Hard 27M · pre-release English/data name','dungeon'],
     ['2027-02-25',226,'Class Advancement','Tier 6 class advancement','Level-gated in Hapadi: Player Lv.172 · Class Lv.280 · Tier 5 class Lv.50 · Hapadi Nine. Date is the projected Hapadi Day 1 reference; actual unlock requires the listed levels.','class-advancement'],
     ['2027-02-25',226,'Feature','Hapadi area-unlock stockpile','Gateway Key ×5 · Magic Drill ×2 · Water Mine ×2 · season item ×5 (QY calls it “lego”; final Global item name unverified)','feature'],
