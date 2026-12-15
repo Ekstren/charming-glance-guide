@@ -1,8 +1,8 @@
 export const timelineData = [
-    // GamesRadar Dec. 15: https://www.gamesradar.com/games/rpg/sword-x-staff-codes/ ; expiry clock/timezone not specified.
-    ['2026-12-15',154,'Event','Gift code · GERALD · community','10 Rare Auroral Badges + 80 Dawnium. GamesRadar reports Dec. 22 expiry; time zone and CG redemption unverified.','event',null,'unconfirmed'],
+    // GamesRadar rewards: https://www.gamesradar.com/games/rpg/sword-x-staff-codes/ ; MEmu expiry: https://www.memuplay.com/blog/sword-x-staff-codes.html (Dec. 15).
+    ['2026-12-15',154,'Event','Gift code · GERALD · community','GamesRadar: 10 Rare Auroral Badges + 80 Dawnium. MEmu: Dec. 22 00:00 UTC-5 (05:00Z). CG unverified.','event','2026-12-22','unconfirmed','2026-12-22T05:00:00Z'],
     // Community reports: https://www.gamesradar.com/games/rpg/sword-x-staff-codes/ and https://waifutiers.com/sword-x-staff/codes/; exact cutoff: https://www.mrguider.org/codes/sword-x-staff-codes/ (Dec. 8, 2026); https://gachafeed.moe/swordstaff/codes/ checked Dec. 13 still omits FREYA.
-    ['2026-12-08',147,'Event','Gift code · FREYA · community','160 Dawnium; GamesRadar/Waifutiers report active Dec. 8. MrGuider cutoff Dec. 15, 00:00 UTC-5 (05:00Z). GachaFeed’s Dec. 13 list still omits FREYA. CG status unverified.','event','2026-12-15','unconfirmed','2026-12-15T05:00:00Z'],
+    ['2026-12-08',147,'Event','Gift code · FREYA · community','160 Dawnium (GamesRadar/Waifutiers). MrGuider: Dec. 15 00:00 UTC-5 (05:00Z). GachaFeed omits it. CG unverified.','event','2026-12-15','unconfirmed','2026-12-15T05:00:00Z'],
     // Public @SwordxStaff X listing mirrored at https://instalker.org/SwordxStaff; tracker record: https://gachafeed.moe/swordstaff/codes/ (Dec. 1, 2026).
     ['2026-12-01',140,'Event','SXSTENSURA','No expiry; CG unknown.','event',null,'unconfirmed'],
     // Community code trackers: https://waifutiers.com/sword-x-staff/codes/ (seen working Nov. 25, 2026) and https://www.pocketgamer.com/sword-x-staff/codes/ (updated Nov. 22).
