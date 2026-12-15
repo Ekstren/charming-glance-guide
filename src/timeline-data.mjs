@@ -143,7 +143,8 @@ export const timelineData = [
     ['2027-02-25',226,'Feature','Hapadi area-unlock stockpile','Gateway Key ×5 · Magic Drill ×2 · Water Mine ×2 · season item ×5 (QY calls it “lego”; final Global item name unverified)','feature'],
     ['2027-02-25',226,'Fantomon','Fantomon Resonance unlock','Level-gated at Player Lv.180 during Hapadi; Day 1 date is only the projected season reference.','fantomon'],
     // Community game-data schedule for Global servers: https://www.purrwikimania.com/blog/update-150 (checked Dec. 5, 2026); future date may move and CG availability is unconfirmed.
-    ['2027-03-01',230,'Event','Electromagnetic Cannon · community','Railgun collab inferred from game data; Global schedule Mar. 1 13:00–Mar. 22 12:00 UTC; CG timing unconfirmed.','event',null,'unconfirmed'],
+    // Japanese account announcement: https://www.sotwe.com/tsueken_JP (Dec. 2026); JP date does not establish Global timing.
+    ['2027-03-01',230,'Event','Electromagnetic Cannon · community','JP announced Railgun T for Dec. 23. Global data suggests Mar. 1 13:00–Mar. 22 12:00 UTC; CG unconfirmed.','event',null,'unconfirmed'],
     ['2027-03-10',239,'Dungeon','Pirate Galleon','Hapadi Day 14 · Normal 35M + Player Lv.190 · Hard 48M · Nightmare 57M · Purgatory 84M · pre-release English/data name','dungeon'],
     ['2027-03-10',239,'Feature','Season Power unlock','Hapadi Day 14 · Player Lv.190','feature'],
     ['2027-03-11',240,'Seasonal Map','Grotesque Fairground','Hapadi Day 15 season map · pre-release English/data name','seasonal-map'],
