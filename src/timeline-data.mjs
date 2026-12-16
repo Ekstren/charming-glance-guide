@@ -141,7 +141,8 @@ export const timelineData = [
     // These absolute dates remain merger-sensitive; the season-day offsets are the stronger reference.
     ['2027-02-25',226,'Region','Hapadi opens','UNCONFIRMED CG S4 projection. QY’s ~112-day S3 puts Hapadi at Day 226 / Feb. 25. An older-server calendar puts Tier 6 at Day 215 / Feb. 14. Feb. 25 leads pending CG telescope/countdown or official Global notice. Hapadi appears in Global relic data.','region',null,'unconfirmed'],
     ['2027-02-25',226,'Dungeon','Ingenious Clocktower','Hapadi Day 1 · Normal · Hard 27M · pre-release English/data name','dungeon'],
-    ['2027-02-25',226,'Class Advancement','Tier 6 class advancement','Level-gated in Hapadi: Player Lv.172 · Class Lv.280 · Tier 5 class Lv.50 · Hapadi Nine. Date is the projected Hapadi Day 1 reference; actual unlock requires the listed levels.','class-advancement'],
+    // Tier 6 names and branches: https://www.prydwen.gg/sword-x-staff/guides and https://www.gacha.gg/sword-x-staff/progression (Dec. 16).
+    ['2027-02-25',226,'Class Advancement','Tier 6 class advancement','Player Lv.172 · total class Lv.280 · T5 Lv.50 · Hapadi Nine. Day 1 is projected. Templar → Justicar · Ravager → Marauder · Magister → Arcanarch · Prophet → Hierarch.','class-advancement'],
     ['2027-02-25',226,'Feature','Hapadi area-unlock stockpile','Gateway Key ×5 · Magic Drill ×2 · Water Mine ×2 · season item ×5 (QY calls it “lego”; final Global item name unverified)','feature'],
     ['2027-02-25',226,'Fantomon','Fantomon Resonance unlock','Level-gated at Player Lv.180 during Hapadi; Day 1 date is only the projected season reference.','fantomon'],
     // Community game-data schedule for Global servers: https://www.purrwikimania.com/blog/update-150 (checked Dec. 5, 2026); future date may move and CG availability is unconfirmed.
