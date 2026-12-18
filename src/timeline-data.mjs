@@ -125,7 +125,8 @@ export const timelineData = [
     ['2026-12-14',153,'Event','Toy Visages teaser · community','Teaser; release and CG timing unknown.','event',null,'unconfirmed'],
     // Community game-data schedule for global servers: https://www.purrwikimania.com/updates (Build 160, checked Dec. 7, 2026); CG availability is unconfirmed.
     ['2026-12-23',162,'Event','PC client launch · community','Global: Dec. 23 15:00 UTC (was Dec. 14); notice through Jan. 12 at latest. CG timing unknown.','event',null,'unconfirmed'],
-    ['2026-12-18',157,'Event','Starfrost Fete · community','Global: Dec. 18 13:00–Jan. 8 12:00 UTC; CG timing unconfirmed.','event',null,'unconfirmed'],
+    // Official Global phase preview: https://x.com/SwordxStaff/status/2133887506747990096 (Dec. 18); UTC hours from https://www.purrwikimania.com/events.
+    ['2026-12-18',157,'Event','Starfrost Fete · community','Global UTC Dec. 18 13:00–Jan. 8 12:00. Outfits/Savage Epoch; Dec. 25 games; Jan. 1 Chief & Molly. CG unconfirmed.','event',null,'unconfirmed'],
     ['2026-12-21',160,'Event','Asuran Wraith & Inari’s Dance · community','Global: Dec. 21 13:00–Jan. 4 12:00 UTC; CG timing unconfirmed.','event',null,'unconfirmed'],
     ['2026-12-25',164,'Event','Starfrost Fete additions · community','Global UTC: Dec. 25 13:00 opens Wonder Boxes, Starfrost Haven, Snowfall Fireworks, Starfrost Bash & Whimsical Mimic; Jan. 1 13:00 opens Starwish Bonds; ends Jan. 8 12:00. CG timing unconfirmed.','event',null,'unconfirmed'],
     // Official dungeon preview: https://discord.com/channels/1410146553573802088/1427172679521407056/1560523971177218138
